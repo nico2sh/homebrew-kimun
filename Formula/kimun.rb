@@ -1,30 +1,30 @@
 class Kimun < Formula
   desc "Terminal-based notes app focused on simplicity and powerful search"
   homepage "https://github.com/nico2sh/kimun"
-  version "0.25.6"
+  version "0.26.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.25.6/kimun-0.25.6-macos-arm64.tar.gz"
-      sha256 "58735a9a2924ecf0bddea21f31594a35ddd284aedcbc85e05b090f03df76fd66"
+      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.26.0/kimun-0.26.0-macos-arm64.tar.gz"
+      sha256 "edecbb284e84e7155e69bf12c9990e6459842d4d4474537266dd5f94389e42b7"
     end
 
     on_intel do
-      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.25.6/kimun-0.25.6-macos-x64.tar.gz"
-      sha256 "8266d4f294a6247950b5e6d34b78b6a464571fec8e69b0d437e3deebda8dba10"
+      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.26.0/kimun-0.26.0-macos-x64.tar.gz"
+      sha256 "f8ef2f982ec902741be05f2492b23d57d2dd93f1f988da0400fe96e640361668"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.25.6/kimun-0.25.6-linux-arm64.tar.gz"
-      sha256 "b17c3957d2e074e4a247132c019f3c767d395bf3844ea4e8266a73fa13a7b544"
+      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.26.0/kimun-0.26.0-linux-arm64.tar.gz"
+      sha256 "c3feda460b586be88ce954c27c977ca3fb696fc65bf32ca7a4d142e2b72fc371"
     end
 
     on_intel do
-      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.25.6/kimun-0.25.6-linux-x64.tar.gz"
-      sha256 "5566afa379aa79df6ab4490426884644c6b4e6775f7c243366dda3caa7573ce3"
+      url "https://github.com/nico2sh/kimun/releases/download/kimun-notes-v0.26.0/kimun-0.26.0-linux-x64.tar.gz"
+      sha256 "dd8d18794a291922044ecbd1bd5b1dbc1819f7cc0d5a366689f0a4f41936ca6c"
     end
   end
 
